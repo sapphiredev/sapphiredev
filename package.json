@@ -20,7 +20,7 @@
 		"@octokit/plugin-retry": "^8.1.1"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "^5.20261203.1",
+		"@cloudflare/workers-types": "^5.20261210.1",
 		"@commitlint/cli": "^21.3.0",
 		"@commitlint/config-conventional": "^21.3.0",
 		"@octokit/webhooks-types": "^7.6.1",
@@ -31,12 +31,12 @@
 		"@typescript-eslint/parser": "^7.18.0",
 		"cz-conventional-changelog": "^3.3.0",
 		"eslint": "^8.57.1",
-		"eslint-config-prettier": "^10.1.9",
+		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-prettier": "^5.5.7",
-		"lint-staged": "^17.6.3",
+		"lint-staged": "^17.7.0",
 		"prettier": "^3.10.2",
 		"typescript": "^5.9.3",
-		"wrangler": "^4.171.0"
+		"wrangler": "^4.173.1"
 	},
 	"resolutions": {
 		"ansi-regex": "^5.0.1",
